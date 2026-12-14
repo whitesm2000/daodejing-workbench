@@ -1,0 +1,85 @@
+{
+  "builder_version": "m3-dataset-v1",
+  "citation_sft": {
+    "all_gold_pass_strict_verify": true,
+    "false_premise_fraction": 0.2473,
+    "gold_rejected_by_verifier": 0,
+    "train_by_subtype": {
+      "commentary_comparison": 85,
+      "commentary_gap": 65,
+      "concept": 110,
+      "witness_comparison": 102,
+      "witness_gap": 32
+    },
+    "val_by_subtype": {
+      "commentary_comparison": 15,
+      "commentary_gap": 12,
+      "concept": 20,
+      "witness_comparison": 18,
+      "witness_gap": 6
+    }
+  },
+  "corpus_db_sha256": "3364a562a993f8b4bbf9ec12c288c1bbd93c16faa8290291496dd0d54942ff0c",
+  "eval_set_sha256": "da49b862d795e4777b58c3109e1eeb40476a7c4c8cefb7bf997c7d8a39ad8dec",
+  "files": {
+    "citation_sft_train.jsonl": {
+      "bytes": 1297121,
+      "rows": 394,
+      "sha256": "c9ba894287964aaf60cf77e7a7b4cf00fe57bfc5620d4a2106157ffe9507add7"
+    },
+    "citation_sft_val.jsonl": {
+      "bytes": 237085,
+      "rows": 71,
+      "sha256": "f9d3bf54b82741f730eb1f9b010020cfd9b217b6b01183886cd72d7bb627f413"
+    },
+    "retrieval_train.jsonl": {
+      "bytes": 2776521,
+      "rows": 2122,
+      "sha256": "0a54bf4459c71ae9ec1b59b02a4b911be1819b5e9cadcc8217e2def48708d9e9"
+    },
+    "retrieval_val.jsonl": {
+      "bytes": 498514,
+      "rows": 389,
+      "sha256": "b745381f99fcf4b5fa332734b9740ba2300c61048ce6c97a36a565c5b99ad985"
+    }
+  },
+  "leakage_audit": {
+    "eval_questions_checked": 100,
+    "exact_overlaps": 0,
+    "high_jaccard_filtered": 1,
+    "max_jaccard_remaining": 0.6316
+  },
+  "leakage_audit_detail": {
+    "jaccard_threshold": 0.7,
+    "rows_checked": 2976
+  },
+  "n_hard_negatives": 4,
+  "retrieval": {
+    "caps": {
+      "bilingual_concept": 650,
+      "commentary_lookup": 500,
+      "commentary_to_witness": 750,
+      "cross_witness": 650
+    },
+    "leak_filtered_by_source_type": {
+      "bilingual_concept": 0,
+      "commentary_lookup": 0,
+      "commentary_to_witness": 0,
+      "cross_witness": 0
+    },
+    "train_by_source_type": {
+      "bilingual_concept": 550,
+      "commentary_lookup": 392,
+      "commentary_to_witness": 629,
+      "cross_witness": 551
+    },
+    "val_by_source_type": {
+      "bilingual_concept": 100,
+      "commentary_lookup": 69,
+      "commentary_to_witness": 121,
+      "cross_witness": 99
+    }
+  },
+  "seed": 42,
+  "val_fraction": 0.15
+}

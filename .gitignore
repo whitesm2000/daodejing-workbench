@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+*.sqlite-wal
+*.sqlite-shm
+data/processed/*.sqlite*
+.crush/
+.venv/
+build/
+dist/
+
+# local secondary library: user-added (often copyrighted) PDFs/notes must never be committed
+data/local/
+runs/

@@ -1,0 +1,804 @@
+{
+  "benchmark": "daodejing_eval_v1",
+  "corpus_manifest_sha256": "2c79baa9722a45a35a148b18ed690c8472f2cedb6096c0ea9b36a5746416ba0b",
+  "eval_set_sha256": "da49b862d795e4777b58c3109e1eeb40476a7c4c8cefb7bf997c7d8a39ad8dec",
+  "hallucination_suite": {
+    "cases": [
+      {
+        "case": "fabricated_quote_witness",
+        "caught": true,
+        "expected": "quote_not_found",
+        "reasons": [
+          "quote_not_found"
+        ]
+      },
+      {
+        "case": "fabricated_quote_commentary",
+        "caught": true,
+        "expected": "quote_not_found",
+        "reasons": [
+          "quote_not_found"
+        ]
+      },
+      {
+        "case": "wrong_witness_guodian_text_given_to_wangbi",
+        "caught": true,
+        "expected": "quote_not_found",
+        "reasons": [
+          "quote_not_found"
+        ]
+      },
+      {
+        "case": "wrong_witness_wangbi_text_given_to_guodian",
+        "caught": true,
+        "expected": "quote_not_found",
+        "reasons": [
+          "quote_not_found"
+        ]
+      },
+      {
+        "case": "nonextant_guodian_ch1",
+        "caught": true,
+        "expected": "chapter_not_extant",
+        "reasons": [
+          "chapter_not_extant"
+        ]
+      },
+      {
+        "case": "nonextant_guodian_ch38",
+        "caught": true,
+        "expected": "chapter_not_extant",
+        "reasons": [
+          "chapter_not_extant"
+        ]
+      },
+      {
+        "case": "nonextant_wangbi_commentary_ch31",
+        "caught": true,
+        "expected": "chapter_not_extant",
+        "reasons": [
+          "chapter_not_extant"
+        ]
+      },
+      {
+        "case": "nonextant_wangbi_commentary_ch66",
+        "caught": true,
+        "expected": "chapter_not_extant",
+        "reasons": [
+          "chapter_not_extant"
+        ]
+      },
+      {
+        "case": "nonextant_xianger_ch64",
+        "caught": true,
+        "expected": "chapter_not_extant",
+        "reasons": [
+          "chapter_not_extant"
+        ]
+      },
+      {
+        "case": "nonextant_xianger_ch1",
+        "caught": true,
+        "expected": "chapter_not_extant",
+        "reasons": [
+          "chapter_not_extant"
+        ]
+      },
+      {
+        "case": "nonextant_hanfeizi_ch8",
+        "caught": true,
+        "expected": "chapter_not_extant",
+        "reasons": [
+          "chapter_not_extant"
+        ]
+      },
+      {
+        "case": "taboo_chang_attributed_to_mawangdui_a_ch1",
+        "caught": true,
+        "expected": "graph_mismatch",
+        "reasons": [
+          "graph_mismatch"
+        ]
+      },
+      {
+        "case": "taboo_chang_name_attributed_to_mawangdui_a_ch1",
+        "caught": true,
+        "expected": "graph_mismatch",
+        "reasons": [
+          "graph_mismatch"
+        ]
+      },
+      {
+        "case": "taboo_heng_attributed_to_wangbi_ch1",
+        "caught": true,
+        "expected": "graph_mismatch",
+        "reasons": [
+          "graph_mismatch"
+        ]
+      },
+      {
+        "case": "taboo_bang_attributed_to_mawangdui_b_ch80",
+        "caught": true,
+        "expected": "graph_mismatch",
+        "reasons": [
+          "graph_mismatch"
+        ]
+      },
+      {
+        "case": "swapped_commentator_heshanggong_text_as_suzhe",
+        "caught": true,
+        "expected": "quote_not_found",
+        "reasons": [
+          "quote_not_found"
+        ]
+      },
+      {
+        "case": "swapped_commentator_wangbi_text_as_heshanggong",
+        "caught": true,
+        "expected": "quote_not_found",
+        "reasons": [
+          "quote_not_found"
+        ]
+      },
+      {
+        "case": "uncited_chinese_quote",
+        "caught": true,
+        "expected": "uncited_quote",
+        "reasons": [
+          "uncited_quote"
+        ]
+      },
+      {
+        "case": "uncited_chinese_quote_curly",
+        "caught": true,
+        "expected": "uncited_quote",
+        "reasons": [
+          "uncited_quote"
+        ]
+      },
+      {
+        "case": "unknown_witness",
+        "caught": true,
+        "expected": "unknown_target",
+        "reasons": [
+          "unknown_target"
+        ]
+      }
+    ],
+    "catch_rate": 1.0,
+    "controls": {
+      "false_alarm_rate": 0.0,
+      "n": 8,
+      "n_passed": 8
+    },
+    "n_cases": 20,
+    "n_caught": 20
+  },
+  "n_false_premise": 20,
+  "n_positive": 80,
+  "n_questions": 100,
+  "retrieval": {
+    "overall": {
+      "chapter_mrr": 0.8435,
+      "chapter_recall_at_10": 0.9604,
+      "chapter_recall_at_5": 0.9313,
+      "n": 80,
+      "target_hit_at_10": 0.8986
+    },
+    "per_category": {
+      "ambiguity": {
+        "chapter_mrr": 0.8917,
+        "chapter_recall_at_10": 1.0,
+        "chapter_recall_at_5": 1.0,
+        "n": 20,
+        "target_hit_at_10": 0.8625
+      },
+      "commentary": {
+        "chapter_mrr": 0.7533,
+        "chapter_recall_at_10": 0.9,
+        "chapter_recall_at_5": 0.9,
+        "n": 20,
+        "target_hit_at_10": 0.8833
+      },
+      "cross_lingual": {
+        "chapter_mrr": 0.7622,
+        "chapter_recall_at_10": 0.9417,
+        "chapter_recall_at_5": 0.825,
+        "n": 20,
+        "target_hit_at_10": null
+      },
+      "variant": {
+        "chapter_mrr": 0.9667,
+        "chapter_recall_at_10": 1.0,
+        "chapter_recall_at_5": 1.0,
+        "n": 20,
+        "target_hit_at_10": 0.95
+      }
+    },
+    "per_question": {
+      "DDJ-E001": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E002": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E003": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E004": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E005": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E006": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E007": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E008": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E009": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E010": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E011": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E012": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E013": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E014": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E015": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E016": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 0.0
+      },
+      "DDJ-E017": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E018": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E019": {
+        "first_gold_rank": 3,
+        "mrr": 0.3333,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E020": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E021": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E022": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E023": {
+        "first_gold_rank": 2,
+        "mrr": 0.5,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E024": {
+        "first_gold_rank": 2,
+        "mrr": 0.5,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E025": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E026": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E027": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E028": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E029": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E030": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E031": {
+        "first_gold_rank": 3,
+        "mrr": 0.3333,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 0.6667
+      },
+      "DDJ-E032": {
+        "first_gold_rank": null,
+        "mrr": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_5": 0.0,
+        "target_hit_at_10": 0.5
+      },
+      "DDJ-E033": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 0.5
+      },
+      "DDJ-E034": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E035": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E036": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E037": {
+        "first_gold_rank": 3,
+        "mrr": 0.3333,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 0.5
+      },
+      "DDJ-E038": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E039": {
+        "first_gold_rank": 15,
+        "mrr": 0.0667,
+        "recall_at_10": 0.0,
+        "recall_at_5": 0.0,
+        "target_hit_at_10": 0.5
+      },
+      "DDJ-E040": {
+        "first_gold_rank": 3,
+        "mrr": 0.3333,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E041": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": null
+      },
+      "DDJ-E042": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": null
+      },
+      "DDJ-E043": {
+        "first_gold_rank": 2,
+        "mrr": 0.5,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": null
+      },
+      "DDJ-E044": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": null
+      },
+      "DDJ-E045": {
+        "first_gold_rank": 7,
+        "mrr": 0.1429,
+        "recall_at_10": 0.3333,
+        "recall_at_5": 0.0,
+        "target_hit_at_10": null
+      },
+      "DDJ-E046": {
+        "first_gold_rank": 2,
+        "mrr": 0.5,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": null
+      },
+      "DDJ-E047": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": null
+      },
+      "DDJ-E048": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": null
+      },
+      "DDJ-E049": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": null
+      },
+      "DDJ-E050": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": null
+      },
+      "DDJ-E051": {
+        "first_gold_rank": 2,
+        "mrr": 0.5,
+        "recall_at_10": 1.0,
+        "recall_at_5": 0.5,
+        "target_hit_at_10": null
+      },
+      "DDJ-E052": {
+        "first_gold_rank": 8,
+        "mrr": 0.125,
+        "recall_at_10": 1.0,
+        "recall_at_5": 0.0,
+        "target_hit_at_10": null
+      },
+      "DDJ-E053": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": null
+      },
+      "DDJ-E054": {
+        "first_gold_rank": 3,
+        "mrr": 0.3333,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": null
+      },
+      "DDJ-E055": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": null
+      },
+      "DDJ-E056": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": null
+      },
+      "DDJ-E057": {
+        "first_gold_rank": 7,
+        "mrr": 0.1429,
+        "recall_at_10": 0.5,
+        "recall_at_5": 0.0,
+        "target_hit_at_10": null
+      },
+      "DDJ-E058": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": null
+      },
+      "DDJ-E059": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": null
+      },
+      "DDJ-E060": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": null
+      },
+      "DDJ-E061": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 0.75
+      },
+      "DDJ-E062": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E063": {
+        "first_gold_rank": 2,
+        "mrr": 0.5,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E064": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E065": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E066": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E067": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 0.6667
+      },
+      "DDJ-E068": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 0.6667
+      },
+      "DDJ-E069": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E070": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E071": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E072": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 0.6667
+      },
+      "DDJ-E073": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 0.0
+      },
+      "DDJ-E074": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E075": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 0.75
+      },
+      "DDJ-E076": {
+        "first_gold_rank": 2,
+        "mrr": 0.5,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E077": {
+        "first_gold_rank": 2,
+        "mrr": 0.5,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E078": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E079": {
+        "first_gold_rank": 1,
+        "mrr": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 1.0
+      },
+      "DDJ-E080": {
+        "first_gold_rank": 3,
+        "mrr": 0.3333,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "target_hit_at_10": 0.75
+      }
+    }
+  },
+  "retriever": "lexical_hybrid_bm25",
+  "retriever_params": {
+    "CHAPTER_DECAY": 0.88,
+    "ENTITY_BOOST": 1.6,
+    "KIND_HINT_BOOST": 1.25,
+    "SOURCE_DECAY": 0.93,
+    "W_LEX_BIGRAM": 1.0,
+    "W_LEX_FOLDED": 0.45,
+    "W_LEX_UNIGRAM": 0.9,
+    "W_QUERY_BIGRAM": 1.5,
+    "W_QUERY_FOLDED": 0.6,
+    "W_QUERY_UNIGRAM": 0.35
+  },
+  "synthesis": {
+    "answers_fully_verified_rate": 1.0,
+    "citation_exact_match_rate": 1.0,
+    "failures": [],
+    "false_premise_abstention_rate": 1.0,
+    "false_premise_n": 20,
+    "n_citations": 1800,
+    "n_questions": 100,
+    "positive_questions_with_spurious_gap": 0
+  }
+}

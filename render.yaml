@@ -1,0 +1,11 @@
+# Render blueprint for the read-only public demo (also runs unchanged as a HuggingFace Docker Space).
+services:
+  - type: web
+    name: ddj-workbench-demo
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /healthz
+    envVars:
+      - key: DDJ_READ_ONLY
+        value: "1"

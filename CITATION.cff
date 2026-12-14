@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+title: "daodejing-workbench: Open Stratified Philology Corpus, Citation Verifier, and Fine-Tuning Lab for the Daodejing"
+message: "If you use this dataset, benchmark, workbench, or fine-tuned LoRA adapters in your research, please cite this repository."
+type: software
+authors:
+  - family-names: Park
+    given-names: Jaeho
+repository-code: "https://github.com/whitesm2000/daodejing-workbench"
+license: MIT
+keywords:
+  - Daodejing
+  - Laozi
+  - Classical Chinese
+  - Digital Humanities
+  - Digital Sinology
+  - Excavated Manuscripts
+  - Guodian
+  - Mawangdui
+  - Citation Verification
+  - Retrieval-Augmented Generation
+  - LoRA
+  - Verifiable Rewards
+abstract: >-
+  An open-source philological workbench, aligned multi-witness corpus (Guodian,
+  Mawangdui A/B, Wang Bi, Heshang Gong, Fu Yi), era-stratified commentary dataset
+  (Han Feizi, Heshang Gong, Xiang'er, Wang Bi, Su Zhe), deterministic citation
+  verifier, 100-question scholarly benchmark, and open-weight LoRA fine-tuning lab
+  for the Daodejing, built exclusively from CC BY-SA 4.0 / Public Domain Chinese
+  Wikisource snapshots.
+version: "0.4.0"
+date-released: "2026-12-13"

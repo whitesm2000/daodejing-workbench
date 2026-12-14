@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ddj-workbench"
+version = "0.1.0"
+description = "Open aligned corpus and pipeline for the Daodejing, from Chinese Wikisource"
+requires-python = ">=3.11"
+dependencies = ["numpy"]
+license = { text = "MIT" }
+
+[project.optional-dependencies]
+web = ["fastapi", "uvicorn", "jinja2", "python-multipart", "httpx"]
+pdf = ["pypdf", "pymupdf"]
+llm = ["anthropic", "openai", "google-genai"]
+ml = ["torch", "transformers>=4.51", "peft>=0.14", "accelerate", "safetensors"]
+mlx = ["mlx", "mlx-lm>=0.24"]
+dev = ["pytest"]
+
+[project.scripts]
+ddj = "ddj_workbench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

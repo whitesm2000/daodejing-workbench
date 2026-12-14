@@ -1,0 +1,73 @@
+{
+  "artifacts": {
+    "commentaries.jsonl": {
+      "rows": 1964,
+      "sha256": "82623194e8a7e6d93a419c4d43421dc40b9d8692c5ee6566cc2b101fe7e2ad63"
+    },
+    "daodejing.sqlite": {
+      "bytes": 1249280,
+      "sha256": "3364a562a993f8b4bbf9ec12c288c1bbd93c16faa8290291496dd0d54942ff0c"
+    },
+    "witnesses.jsonl": {
+      "rows": 438,
+      "sha256": "ff52ae65640bc7820bafc9775bc724ad63956062291c91ca3d64b36ab3325f14"
+    }
+  },
+  "license": "CC BY-SA 4.0 (Wikisource); underlying text public domain",
+  "raw_sources": {
+    "fuyi": {
+      "revid": 11135762,
+      "sha256": "30e6b699a8483ff884814724bd74df0abdff17e7337a02def47d104ad842b9cd"
+    },
+    "guodian": {
+      "revid": 1705904,
+      "sha256": "b803e726c1c385f6f6c72b415bfbdf3b7c5912f63a4605980f0dcbf21495de79"
+    },
+    "hanfeizi_jielao": {
+      "revid": 2327679,
+      "sha256": "b22cf7d95a012b2ecd8ff45ad9404fd94a15f7745ba7859dbd45c250028774ae"
+    },
+    "hanfeizi_yulao": {
+      "revid": 2266728,
+      "sha256": "f2620984cb7ccf8a78136ae0a020865bf6178bb71965b74554d052af1f9c1143"
+    },
+    "heshanggong_de": {
+      "revid": 1552800,
+      "sha256": "73adfafc9a6a768a11961c2dd1d089f3a7b44a5359b7762222998db1cf3e16a3"
+    },
+    "heshanggong_shang": {
+      "revid": 2019760,
+      "sha256": "cadd9889f4fd6bd6875981b8407212a8d7d8f977349625811b2daf8f0481a461"
+    },
+    "mawangdui_a": {
+      "revid": 11135289,
+      "sha256": "45c46cb7137ee9533afb8152c747d360f192dccf096697b0d4654465a3cc3860"
+    },
+    "mawangdui_b": {
+      "revid": 11135282,
+      "sha256": "29023bde530f3fb8796bd62c031a774a28c8b2049780825737d095344966634c"
+    },
+    "suzhe_shang": {
+      "revid": 791002,
+      "sha256": "4732cc404b9a7fbdfbdc7f8138b57c6b03668b365d1e34b0b7a256dc1237082c"
+    },
+    "suzhe_xia": {
+      "revid": 791004,
+      "sha256": "dd5b33b6b58f0e71048ea11e11b82ee98bbe0334b1707c2af8bdcec726241cfb"
+    },
+    "wangbi": {
+      "revid": 14096719,
+      "sha256": "ca8e149577bd5c81cb95d2a145696754eb5cb90ecc428786e6a9b59318a89a3b"
+    },
+    "xianger": {
+      "revid": 2607101,
+      "sha256": "3736a4622888d9e2a3d81c1abdd9112a0ed8d9912f7402d3eca91eddf736561f"
+    }
+  },
+  "row_counts": {
+    "canonical_clauses": 1143,
+    "commentaries": 1964,
+    "sources": 12,
+    "witness_chapters": 438
+  }
+}

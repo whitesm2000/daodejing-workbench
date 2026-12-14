@@ -1,0 +1,131 @@
+{
+  "baseline": "lexical_hybrid_bm25",
+  "benchmark": "daodejing_eval_v1",
+  "candidates": {
+    "base-qwen3-4b-4bit": {
+      "generation": {
+        "answers_fully_verified_rate": {
+          "baseline": 1.0,
+          "candidate": 0.51,
+          "delta": -0.49
+        },
+        "citation_exact_match_rate": {
+          "baseline": 1.0,
+          "candidate": 0.7451,
+          "delta": -0.2549
+        },
+        "false_premise_abstention_rate": {
+          "baseline": 1.0,
+          "candidate": 0.65,
+          "delta": -0.35
+        },
+        "graph_mismatch_count": {
+          "baseline": null,
+          "candidate": 2,
+          "delta": null
+        },
+        "uncited_quote_count": {
+          "baseline": null,
+          "candidate": 124,
+          "delta": null
+        }
+      },
+      "model": "mlx-community/Qwen3-4B-4bit",
+      "retriever": "lexical_hybrid_bm25"
+    },
+    "full-m3-lora-rerank+rft-qwen3-4b": {
+      "generation": {
+        "answers_fully_verified_rate": {
+          "baseline": 1.0,
+          "candidate": 0.78,
+          "delta": -0.22
+        },
+        "citation_exact_match_rate": {
+          "baseline": 1.0,
+          "candidate": 0.8966,
+          "delta": -0.1034
+        },
+        "false_premise_abstention_rate": {
+          "baseline": 1.0,
+          "candidate": 1.0,
+          "delta": 0.0
+        },
+        "graph_mismatch_count": {
+          "baseline": null,
+          "candidate": 0,
+          "delta": null
+        },
+        "uncited_quote_count": {
+          "baseline": null,
+          "candidate": 30,
+          "delta": null
+        }
+      },
+      "model": "mlx-community/Qwen3-4B-4bit",
+      "retriever": "hybrid[lexical_hybrid_bm25->qwen_reranker+lora]"
+    },
+    "sft+rft-qwen3-4b-4bit": {
+      "generation": {
+        "answers_fully_verified_rate": {
+          "baseline": 1.0,
+          "candidate": 0.81,
+          "delta": -0.19
+        },
+        "citation_exact_match_rate": {
+          "baseline": 1.0,
+          "candidate": 0.9252,
+          "delta": -0.0748
+        },
+        "false_premise_abstention_rate": {
+          "baseline": 1.0,
+          "candidate": 1.0,
+          "delta": 0.0
+        },
+        "graph_mismatch_count": {
+          "baseline": null,
+          "candidate": 0,
+          "delta": null
+        },
+        "uncited_quote_count": {
+          "baseline": null,
+          "candidate": 5,
+          "delta": null
+        }
+      },
+      "model": "mlx-community/Qwen3-4B-4bit",
+      "retriever": "lexical_hybrid_bm25"
+    },
+    "sft-qwen3-4b-4bit": {
+      "generation": {
+        "answers_fully_verified_rate": {
+          "baseline": 1.0,
+          "candidate": 0.73,
+          "delta": -0.27
+        },
+        "citation_exact_match_rate": {
+          "baseline": 1.0,
+          "candidate": 0.8816,
+          "delta": -0.1184
+        },
+        "false_premise_abstention_rate": {
+          "baseline": 1.0,
+          "candidate": 1.0,
+          "delta": 0.0
+        },
+        "graph_mismatch_count": {
+          "baseline": null,
+          "candidate": 0,
+          "delta": null
+        },
+        "uncited_quote_count": {
+          "baseline": null,
+          "candidate": 2,
+          "delta": null
+        }
+      },
+      "model": "mlx-community/Qwen3-4B-4bit",
+      "retriever": "lexical_hybrid_bm25"
+    }
+  },
+  "markdown": "### base-qwen3-4b-4bit vs lexical_hybrid_bm25\n\n| generation metric | baseline | candidate | delta |\n|---|---:|---:|---:|\n| citation_exact_match_rate | 1.0000 | 0.7451 | -0.255 |\n| answers_fully_verified_rate | 1.0000 | 0.5100 | -0.490 |\n| false_premise_abstention_rate | 1.0000 | 0.6500 | -0.350 |\n| graph_mismatch_count | - | 2 | - |\n| uncited_quote_count | - | 124 | - |\n\n### sft-qwen3-4b-4bit vs lexical_hybrid_bm25\n\n| generation metric | baseline | candidate | delta |\n|---|---:|---:|---:|\n| citation_exact_match_rate | 1.0000 | 0.8816 | -0.118 |\n| answers_fully_verified_rate | 1.0000 | 0.7300 | -0.270 |\n| false_premise_abstention_rate | 1.0000 | 1.0000 | +0.000 |\n| graph_mismatch_count | - | 0 | - |\n| uncited_quote_count | - | 2 | - |\n\n### sft+rft-qwen3-4b-4bit vs lexical_hybrid_bm25\n\n| generation metric | baseline | candidate | delta |\n|---|---:|---:|---:|\n| citation_exact_match_rate | 1.0000 | 0.9252 | -0.075 |\n| answers_fully_verified_rate | 1.0000 | 0.8100 | -0.190 |\n| false_premise_abstention_rate | 1.0000 | 1.0000 | +0.000 |\n| graph_mismatch_count | - | 0 | - |\n| uncited_quote_count | - | 5 | - |\n\n### full-m3-lora-rerank+rft-qwen3-4b vs lexical_hybrid_bm25\n\n| generation metric | baseline | candidate | delta |\n|---|---:|---:|---:|\n| citation_exact_match_rate | 1.0000 | 0.8966 | -0.103 |\n| answers_fully_verified_rate | 1.0000 | 0.7800 | -0.220 |\n| false_premise_abstention_rate | 1.0000 | 1.0000 | +0.000 |\n| graph_mismatch_count | - | 0 | - |\n| uncited_quote_count | - | 30 | - |\n"
+}

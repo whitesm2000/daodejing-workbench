@@ -1,0 +1,3 @@
+# corpus snapshots and exports are hashed byte-for-byte: never normalize line endings
+data/** -text
+*.jsonl -text

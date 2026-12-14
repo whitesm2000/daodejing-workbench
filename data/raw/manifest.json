@@ -1,0 +1,134 @@
+{
+  "fuyi": {
+    "fetch_mode": "wikitext",
+    "file": "fuyi.wiki.txt",
+    "license": "CC BY-SA 4.0 (Wikisource); underlying text public domain",
+    "page_title": "道德經古本篇",
+    "revid": 11135762,
+    "sha256": "30e6b699a8483ff884814724bd74df0abdff17e7337a02def47d104ad842b9cd",
+    "source_id": "fuyi",
+    "timestamp": "2026-10-19T17:49:30Z",
+    "url": "https://zh.wikisource.org/wiki/%E9%81%93%E5%BE%B7%E7%B6%93%E5%8F%A4%E6%9C%AC%E7%AF%87"
+  },
+  "guodian": {
+    "fetch_mode": "wikitext",
+    "file": "guodian.wiki.txt",
+    "license": "CC BY-SA 4.0 (Wikisource); underlying text public domain",
+    "page_title": "郭店楚墓竹簡",
+    "revid": 1705904,
+    "sha256": "b803e726c1c385f6f6c72b415bfbdf3b7c5912f63a4605980f0dcbf21495de79",
+    "source_id": "guodian",
+    "timestamp": "2019-08-09T04:27:56Z",
+    "url": "https://zh.wikisource.org/wiki/%E9%83%AD%E5%BA%97%E6%A5%9A%E5%A2%93%E7%AB%B9%E7%B0%A1"
+  },
+  "hanfeizi_jielao": {
+    "fetch_mode": "wikitext",
+    "file": "hanfeizi_jielao.wiki.txt",
+    "license": "CC BY-SA 4.0 (Wikisource); underlying text public domain",
+    "page_title": "韓非子/解老",
+    "revid": 2327679,
+    "sha256": "b22cf7d95a012b2ecd8ff45ad9404fd94a15f7745ba7859dbd45c250028774ae",
+    "source_id": "hanfeizi_jielao",
+    "timestamp": "2023-10-29T10:04:14Z",
+    "url": "https://zh.wikisource.org/wiki/%E9%9F%93%E9%9D%9E%E5%AD%90/%E8%A7%A3%E8%80%81"
+  },
+  "hanfeizi_yulao": {
+    "fetch_mode": "wikitext",
+    "file": "hanfeizi_yulao.wiki.txt",
+    "license": "CC BY-SA 4.0 (Wikisource); underlying text public domain",
+    "page_title": "韓非子/喻老",
+    "revid": 2266728,
+    "sha256": "f2620984cb7ccf8a78136ae0a020865bf6178bb71965b74554d052af1f9c1143",
+    "source_id": "hanfeizi_yulao",
+    "timestamp": "2023-03-04T03:39:41Z",
+    "url": "https://zh.wikisource.org/wiki/%E9%9F%93%E9%9D%9E%E5%AD%90/%E5%96%BB%E8%80%81"
+  },
+  "heshanggong_de": {
+    "fetch_mode": "wikitext",
+    "file": "heshanggong_de.wiki.txt",
+    "license": "CC BY-SA 4.0 (Wikisource); underlying text public domain",
+    "page_title": "老子河上公章句/德經",
+    "revid": 1552800,
+    "sha256": "73adfafc9a6a768a11961c2dd1d089f3a7b44a5359b7762222998db1cf3e16a3",
+    "source_id": "heshanggong_de",
+    "timestamp": "2019-03-23T12:42:42Z",
+    "url": "https://zh.wikisource.org/wiki/%E8%80%81%E5%AD%90%E6%B2%B3%E4%B8%8A%E5%85%AC%E7%AB%A0%E5%8F%A5/%E5%BE%B7%E7%B6%93"
+  },
+  "heshanggong_shang": {
+    "fetch_mode": "wikitext",
+    "file": "heshanggong_shang.wiki.txt",
+    "license": "CC BY-SA 4.0 (Wikisource); underlying text public domain",
+    "page_title": "老子河上公章句/上",
+    "revid": 2019760,
+    "sha256": "cadd9889f4fd6bd6875981b8407212a8d7d8f977349625811b2daf8f0481a461",
+    "source_id": "heshanggong_shang",
+    "timestamp": "2021-03-10T05:29:17Z",
+    "url": "https://zh.wikisource.org/wiki/%E8%80%81%E5%AD%90%E6%B2%B3%E4%B8%8A%E5%85%AC%E7%AB%A0%E5%8F%A5/%E4%B8%8A"
+  },
+  "mawangdui_a": {
+    "fetch_mode": "parse_html",
+    "file": "mawangdui_a.parsed.html",
+    "license": "CC BY-SA 4.0 (Wikisource); underlying text public domain",
+    "page_title": "老子 (帛書甲本)",
+    "revid": 11135289,
+    "sha256": "45c46cb7137ee9533afb8152c747d360f192dccf096697b0d4654465a3cc3860",
+    "source_id": "mawangdui_a",
+    "timestamp": "2026-10-18T14:51:10Z",
+    "url": "https://zh.wikisource.org/wiki/%E8%80%81%E5%AD%90_(%E5%B8%9B%E6%9B%B8%E7%94%B2%E6%9C%AC)"
+  },
+  "mawangdui_b": {
+    "fetch_mode": "parse_html",
+    "file": "mawangdui_b.parsed.html",
+    "license": "CC BY-SA 4.0 (Wikisource); underlying text public domain",
+    "page_title": "老子 (帛書乙本)",
+    "revid": 11135282,
+    "sha256": "29023bde530f3fb8796bd62c031a774a28c8b2049780825737d095344966634c",
+    "source_id": "mawangdui_b",
+    "timestamp": "2026-10-18T14:41:09Z",
+    "url": "https://zh.wikisource.org/wiki/%E8%80%81%E5%AD%90_(%E5%B8%9B%E6%9B%B8%E4%B9%99%E6%9C%AC)"
+  },
+  "suzhe_shang": {
+    "fetch_mode": "wikitext",
+    "file": "suzhe_shang.wiki.txt",
+    "license": "CC BY-SA 4.0 (Wikisource); underlying text public domain",
+    "page_title": "老子解 (四庫全書本)/卷上",
+    "revid": 791002,
+    "sha256": "4732cc404b9a7fbdfbdc7f8138b57c6b03668b365d1e34b0b7a256dc1237082c",
+    "source_id": "suzhe_shang",
+    "timestamp": "2016-10-27T21:54:26Z",
+    "url": "https://zh.wikisource.org/wiki/%E8%80%81%E5%AD%90%E8%A7%A3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7%E4%B8%8A"
+  },
+  "suzhe_xia": {
+    "fetch_mode": "wikitext",
+    "file": "suzhe_xia.wiki.txt",
+    "license": "CC BY-SA 4.0 (Wikisource); underlying text public domain",
+    "page_title": "老子解 (四庫全書本)/卷下",
+    "revid": 791004,
+    "sha256": "dd5b33b6b58f0e71048ea11e11b82ee98bbe0334b1707c2af8bdcec726241cfb",
+    "source_id": "suzhe_xia",
+    "timestamp": "2016-10-27T21:54:46Z",
+    "url": "https://zh.wikisource.org/wiki/%E8%80%81%E5%AD%90%E8%A7%A3_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7%E4%B8%8B"
+  },
+  "wangbi": {
+    "fetch_mode": "wikitext",
+    "file": "wangbi.wiki.txt",
+    "license": "CC BY-SA 4.0 (Wikisource); underlying text public domain",
+    "page_title": "道德經 (王弼本)",
+    "revid": 14096719,
+    "sha256": "ca8e149577bd5c81cb95d2a145696754eb5cb90ecc428786e6a9b59318a89a3b",
+    "source_id": "wangbi",
+    "timestamp": "2026-12-04T21:52:38Z",
+    "url": "https://zh.wikisource.org/wiki/%E9%81%93%E5%BE%B7%E7%B6%93_(%E7%8E%8B%E5%BC%BC%E6%9C%AC)"
+  },
+  "xianger": {
+    "fetch_mode": "wikitext",
+    "file": "xianger.wiki.txt",
+    "license": "CC BY-SA 4.0 (Wikisource); underlying text public domain",
+    "page_title": "老子想爾注",
+    "revid": 2607101,
+    "sha256": "3736a4622888d9e2a3d81c1abdd9112a0ed8d9912f7402d3eca91eddf736561f",
+    "source_id": "xianger",
+    "timestamp": "2025-10-16T09:48:48Z",
+    "url": "https://zh.wikisource.org/wiki/%E8%80%81%E5%AD%90%E6%83%B3%E7%88%BE%E6%B3%A8"
+  }
+}

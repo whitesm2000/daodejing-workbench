@@ -1,0 +1,829 @@
+{
+  "baseline": "lexical_hybrid_bm25",
+  "benchmark": "daodejing_eval_v1",
+  "candidates": {
+    "hybrid-bm25+lora-qwen3-rerank-0.6b": {
+      "retrieval": {
+        "ambiguity": {
+          "chapter_mrr": {
+            "baseline": 0.8917,
+            "candidate": 1.0,
+            "delta": 0.1083
+          },
+          "chapter_recall_at_10": {
+            "baseline": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          "chapter_recall_at_5": {
+            "baseline": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          "n": 20,
+          "target_hit_at_10": {
+            "baseline": 0.8625,
+            "candidate": 0.815,
+            "delta": -0.0475
+          }
+        },
+        "commentary": {
+          "chapter_mrr": {
+            "baseline": 0.7533,
+            "candidate": 0.8028,
+            "delta": 0.0495
+          },
+          "chapter_recall_at_10": {
+            "baseline": 0.9,
+            "candidate": 0.9,
+            "delta": 0.0
+          },
+          "chapter_recall_at_5": {
+            "baseline": 0.9,
+            "candidate": 0.9,
+            "delta": 0.0
+          },
+          "n": 20,
+          "target_hit_at_10": {
+            "baseline": 0.8833,
+            "candidate": 0.8667,
+            "delta": -0.0166
+          }
+        },
+        "cross_lingual": {
+          "chapter_mrr": {
+            "baseline": 0.7622,
+            "candidate": 0.8988,
+            "delta": 0.1366
+          },
+          "chapter_recall_at_10": {
+            "baseline": 0.9417,
+            "candidate": 0.9417,
+            "delta": 0.0
+          },
+          "chapter_recall_at_5": {
+            "baseline": 0.825,
+            "candidate": 0.8917,
+            "delta": 0.0667
+          },
+          "n": 20,
+          "target_hit_at_10": {
+            "baseline": null,
+            "candidate": null,
+            "delta": null
+          }
+        },
+        "overall": {
+          "chapter_mrr": {
+            "baseline": 0.8435,
+            "candidate": 0.9108,
+            "delta": 0.0673
+          },
+          "chapter_recall_at_10": {
+            "baseline": 0.9604,
+            "candidate": 0.9604,
+            "delta": 0.0
+          },
+          "chapter_recall_at_5": {
+            "baseline": 0.9313,
+            "candidate": 0.9479,
+            "delta": 0.0166
+          },
+          "n": 80,
+          "target_hit_at_10": {
+            "baseline": 0.8986,
+            "candidate": 0.8939,
+            "delta": -0.0047
+          }
+        },
+        "variant": {
+          "chapter_mrr": {
+            "baseline": 0.9667,
+            "candidate": 0.9417,
+            "delta": -0.025
+          },
+          "chapter_recall_at_10": {
+            "baseline": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          "chapter_recall_at_5": {
+            "baseline": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          "n": 20,
+          "target_hit_at_10": {
+            "baseline": 0.95,
+            "candidate": 1.0,
+            "delta": 0.05
+          }
+        }
+      },
+      "retriever": "hybrid[lexical_hybrid_bm25->qwen_reranker+lora]",
+      "synthesis": {
+        "answers_fully_verified_rate": {
+          "baseline": 1.0,
+          "candidate": 1.0,
+          "delta": 0.0
+        },
+        "citation_exact_match_rate": {
+          "baseline": 1.0,
+          "candidate": 1.0,
+          "delta": 0.0
+        },
+        "false_premise_abstention_rate": {
+          "baseline": 1.0,
+          "candidate": 1.0,
+          "delta": 0.0
+        }
+      }
+    },
+    "hybrid-bm25+zs-qwen3-rerank-0.6b": {
+      "retrieval": {
+        "ambiguity": {
+          "chapter_mrr": {
+            "baseline": 0.8917,
+            "candidate": 0.9417,
+            "delta": 0.05
+          },
+          "chapter_recall_at_10": {
+            "baseline": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          "chapter_recall_at_5": {
+            "baseline": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          "n": 20,
+          "target_hit_at_10": {
+            "baseline": 0.8625,
+            "candidate": 0.8067,
+            "delta": -0.0558
+          }
+        },
+        "commentary": {
+          "chapter_mrr": {
+            "baseline": 0.7533,
+            "candidate": 0.7563,
+            "delta": 0.003
+          },
+          "chapter_recall_at_10": {
+            "baseline": 0.9,
+            "candidate": 0.95,
+            "delta": 0.05
+          },
+          "chapter_recall_at_5": {
+            "baseline": 0.9,
+            "candidate": 0.9,
+            "delta": 0.0
+          },
+          "n": 20,
+          "target_hit_at_10": {
+            "baseline": 0.8833,
+            "candidate": 0.85,
+            "delta": -0.0333
+          }
+        },
+        "cross_lingual": {
+          "chapter_mrr": {
+            "baseline": 0.7622,
+            "candidate": 0.8375,
+            "delta": 0.0753
+          },
+          "chapter_recall_at_10": {
+            "baseline": 0.9417,
+            "candidate": 0.9417,
+            "delta": 0.0
+          },
+          "chapter_recall_at_5": {
+            "baseline": 0.825,
+            "candidate": 0.9417,
+            "delta": 0.1167
+          },
+          "n": 20,
+          "target_hit_at_10": {
+            "baseline": null,
+            "candidate": null,
+            "delta": null
+          }
+        },
+        "overall": {
+          "chapter_mrr": {
+            "baseline": 0.8435,
+            "candidate": 0.8755,
+            "delta": 0.032
+          },
+          "chapter_recall_at_10": {
+            "baseline": 0.9604,
+            "candidate": 0.9729,
+            "delta": 0.0125
+          },
+          "chapter_recall_at_5": {
+            "baseline": 0.9313,
+            "candidate": 0.9604,
+            "delta": 0.0291
+          },
+          "n": 80,
+          "target_hit_at_10": {
+            "baseline": 0.8986,
+            "candidate": 0.8856,
+            "delta": -0.013
+          }
+        },
+        "variant": {
+          "chapter_mrr": {
+            "baseline": 0.9667,
+            "candidate": 0.9667,
+            "delta": 0.0
+          },
+          "chapter_recall_at_10": {
+            "baseline": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          "chapter_recall_at_5": {
+            "baseline": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          "n": 20,
+          "target_hit_at_10": {
+            "baseline": 0.95,
+            "candidate": 1.0,
+            "delta": 0.05
+          }
+        }
+      },
+      "retriever": "hybrid[lexical_hybrid_bm25->qwen_reranker]",
+      "synthesis": {
+        "answers_fully_verified_rate": {
+          "baseline": 1.0,
+          "candidate": 1.0,
+          "delta": 0.0
+        },
+        "citation_exact_match_rate": {
+          "baseline": 1.0,
+          "candidate": 1.0,
+          "delta": 0.0
+        },
+        "false_premise_abstention_rate": {
+          "baseline": 1.0,
+          "candidate": 1.0,
+          "delta": 0.0
+        }
+      }
+    },
+    "hybrid-rrf+lora-embed+lora-rerank": {
+      "retrieval": {
+        "ambiguity": {
+          "chapter_mrr": {
+            "baseline": 0.8917,
+            "candidate": 0.95,
+            "delta": 0.0583
+          },
+          "chapter_recall_at_10": {
+            "baseline": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          "chapter_recall_at_5": {
+            "baseline": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          "n": 20,
+          "target_hit_at_10": {
+            "baseline": 0.8625,
+            "candidate": 0.6692,
+            "delta": -0.1933
+          }
+        },
+        "commentary": {
+          "chapter_mrr": {
+            "baseline": 0.7533,
+            "candidate": 0.7536,
+            "delta": 0.0003
+          },
+          "chapter_recall_at_10": {
+            "baseline": 0.9,
+            "candidate": 0.9,
+            "delta": 0.0
+          },
+          "chapter_recall_at_5": {
+            "baseline": 0.9,
+            "candidate": 0.9,
+            "delta": 0.0
+          },
+          "n": 20,
+          "target_hit_at_10": {
+            "baseline": 0.8833,
+            "candidate": 0.9833,
+            "delta": 0.1
+          }
+        },
+        "cross_lingual": {
+          "chapter_mrr": {
+            "baseline": 0.7622,
+            "candidate": 0.9525,
+            "delta": 0.1903
+          },
+          "chapter_recall_at_10": {
+            "baseline": 0.9417,
+            "candidate": 0.95,
+            "delta": 0.0083
+          },
+          "chapter_recall_at_5": {
+            "baseline": 0.825,
+            "candidate": 0.95,
+            "delta": 0.125
+          },
+          "n": 20,
+          "target_hit_at_10": {
+            "baseline": null,
+            "candidate": null,
+            "delta": null
+          }
+        },
+        "overall": {
+          "chapter_mrr": {
+            "baseline": 0.8435,
+            "candidate": 0.9015,
+            "delta": 0.058
+          },
+          "chapter_recall_at_10": {
+            "baseline": 0.9604,
+            "candidate": 0.9625,
+            "delta": 0.0021
+          },
+          "chapter_recall_at_5": {
+            "baseline": 0.9313,
+            "candidate": 0.9563,
+            "delta": 0.025
+          },
+          "n": 80,
+          "target_hit_at_10": {
+            "baseline": 0.8986,
+            "candidate": 0.8508,
+            "delta": -0.0478
+          }
+        },
+        "variant": {
+          "chapter_mrr": {
+            "baseline": 0.9667,
+            "candidate": 0.95,
+            "delta": -0.0167
+          },
+          "chapter_recall_at_10": {
+            "baseline": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          "chapter_recall_at_5": {
+            "baseline": 1.0,
+            "candidate": 0.975,
+            "delta": -0.025
+          },
+          "n": 20,
+          "target_hit_at_10": {
+            "baseline": 0.95,
+            "candidate": 0.9,
+            "delta": -0.05
+          }
+        }
+      },
+      "retriever": "hybrid[rrf(lexical_hybrid_bm25+qwen_embedding+lora)->qwen_reranker+lora]",
+      "synthesis": {
+        "answers_fully_verified_rate": {
+          "baseline": 1.0,
+          "candidate": 1.0,
+          "delta": 0.0
+        },
+        "citation_exact_match_rate": {
+          "baseline": 1.0,
+          "candidate": 1.0,
+          "delta": 0.0
+        },
+        "false_premise_abstention_rate": {
+          "baseline": 1.0,
+          "candidate": 1.0,
+          "delta": 0.0
+        }
+      }
+    },
+    "hybrid-rrf+zs-embed+lora-rerank": {
+      "retrieval": {
+        "ambiguity": {
+          "chapter_mrr": {
+            "baseline": 0.8917,
+            "candidate": 0.87,
+            "delta": -0.0217
+          },
+          "chapter_recall_at_10": {
+            "baseline": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          "chapter_recall_at_5": {
+            "baseline": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          "n": 20,
+          "target_hit_at_10": {
+            "baseline": 0.8625,
+            "candidate": 0.7217,
+            "delta": -0.1408
+          }
+        },
+        "commentary": {
+          "chapter_mrr": {
+            "baseline": 0.7533,
+            "candidate": 0.7535,
+            "delta": 0.0002
+          },
+          "chapter_recall_at_10": {
+            "baseline": 0.9,
+            "candidate": 1.0,
+            "delta": 0.1
+          },
+          "chapter_recall_at_5": {
+            "baseline": 0.9,
+            "candidate": 0.9,
+            "delta": 0.0
+          },
+          "n": 20,
+          "target_hit_at_10": {
+            "baseline": 0.8833,
+            "candidate": 0.8333,
+            "delta": -0.05
+          }
+        },
+        "cross_lingual": {
+          "chapter_mrr": {
+            "baseline": 0.7622,
+            "candidate": 0.9138,
+            "delta": 0.1516
+          },
+          "chapter_recall_at_10": {
+            "baseline": 0.9417,
+            "candidate": 0.95,
+            "delta": 0.0083
+          },
+          "chapter_recall_at_5": {
+            "baseline": 0.825,
+            "candidate": 0.875,
+            "delta": 0.05
+          },
+          "n": 20,
+          "target_hit_at_10": {
+            "baseline": null,
+            "candidate": null,
+            "delta": null
+          }
+        },
+        "overall": {
+          "chapter_mrr": {
+            "baseline": 0.8435,
+            "candidate": 0.8618,
+            "delta": 0.0183
+          },
+          "chapter_recall_at_10": {
+            "baseline": 0.9604,
+            "candidate": 0.9875,
+            "delta": 0.0271
+          },
+          "chapter_recall_at_5": {
+            "baseline": 0.9313,
+            "candidate": 0.9437,
+            "delta": 0.0124
+          },
+          "n": 80,
+          "target_hit_at_10": {
+            "baseline": 0.8986,
+            "candidate": 0.8267,
+            "delta": -0.0719
+          }
+        },
+        "variant": {
+          "chapter_mrr": {
+            "baseline": 0.9667,
+            "candidate": 0.91,
+            "delta": -0.0567
+          },
+          "chapter_recall_at_10": {
+            "baseline": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          "chapter_recall_at_5": {
+            "baseline": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          "n": 20,
+          "target_hit_at_10": {
+            "baseline": 0.95,
+            "candidate": 0.925,
+            "delta": -0.025
+          }
+        }
+      },
+      "retriever": "hybrid[rrf(lexical_hybrid_bm25+qwen_embedding)->qwen_reranker+lora]",
+      "synthesis": {
+        "answers_fully_verified_rate": {
+          "baseline": 1.0,
+          "candidate": 1.0,
+          "delta": 0.0
+        },
+        "citation_exact_match_rate": {
+          "baseline": 1.0,
+          "candidate": 1.0,
+          "delta": 0.0
+        },
+        "false_premise_abstention_rate": {
+          "baseline": 1.0,
+          "candidate": 1.0,
+          "delta": 0.0
+        }
+      }
+    },
+    "lora-qwen3-embed-0.6b": {
+      "retrieval": {
+        "ambiguity": {
+          "chapter_mrr": {
+            "baseline": 0.8917,
+            "candidate": 0.8046,
+            "delta": -0.0871
+          },
+          "chapter_recall_at_10": {
+            "baseline": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          "chapter_recall_at_5": {
+            "baseline": 1.0,
+            "candidate": 0.95,
+            "delta": -0.05
+          },
+          "n": 20,
+          "target_hit_at_10": {
+            "baseline": 0.8625,
+            "candidate": 0.5592,
+            "delta": -0.3033
+          }
+        },
+        "commentary": {
+          "chapter_mrr": {
+            "baseline": 0.7533,
+            "candidate": 0.66,
+            "delta": -0.0933
+          },
+          "chapter_recall_at_10": {
+            "baseline": 0.9,
+            "candidate": 0.725,
+            "delta": -0.175
+          },
+          "chapter_recall_at_5": {
+            "baseline": 0.9,
+            "candidate": 0.725,
+            "delta": -0.175
+          },
+          "n": 20,
+          "target_hit_at_10": {
+            "baseline": 0.8833,
+            "candidate": 0.95,
+            "delta": 0.0667
+          }
+        },
+        "cross_lingual": {
+          "chapter_mrr": {
+            "baseline": 0.7622,
+            "candidate": 0.8171,
+            "delta": 0.0549
+          },
+          "chapter_recall_at_10": {
+            "baseline": 0.9417,
+            "candidate": 0.95,
+            "delta": 0.0083
+          },
+          "chapter_recall_at_5": {
+            "baseline": 0.825,
+            "candidate": 0.875,
+            "delta": 0.05
+          },
+          "n": 20,
+          "target_hit_at_10": {
+            "baseline": null,
+            "candidate": null,
+            "delta": null
+          }
+        },
+        "overall": {
+          "chapter_mrr": {
+            "baseline": 0.8435,
+            "candidate": 0.7734,
+            "delta": -0.0701
+          },
+          "chapter_recall_at_10": {
+            "baseline": 0.9604,
+            "candidate": 0.9187,
+            "delta": -0.0417
+          },
+          "chapter_recall_at_5": {
+            "baseline": 0.9313,
+            "candidate": 0.8812,
+            "delta": -0.0501
+          },
+          "n": 80,
+          "target_hit_at_10": {
+            "baseline": 0.8986,
+            "candidate": 0.7447,
+            "delta": -0.1539
+          }
+        },
+        "variant": {
+          "chapter_mrr": {
+            "baseline": 0.9667,
+            "candidate": 0.8117,
+            "delta": -0.155
+          },
+          "chapter_recall_at_10": {
+            "baseline": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          "chapter_recall_at_5": {
+            "baseline": 1.0,
+            "candidate": 0.975,
+            "delta": -0.025
+          },
+          "n": 20,
+          "target_hit_at_10": {
+            "baseline": 0.95,
+            "candidate": 0.725,
+            "delta": -0.225
+          }
+        }
+      },
+      "retriever": "qwen_embedding+lora",
+      "synthesis": {
+        "answers_fully_verified_rate": {
+          "baseline": 1.0,
+          "candidate": 1.0,
+          "delta": 0.0
+        },
+        "citation_exact_match_rate": {
+          "baseline": 1.0,
+          "candidate": 1.0,
+          "delta": 0.0
+        },
+        "false_premise_abstention_rate": {
+          "baseline": 1.0,
+          "candidate": 1.0,
+          "delta": 0.0
+        }
+      }
+    },
+    "zero-shot-qwen3-embed-0.6b": {
+      "retrieval": {
+        "ambiguity": {
+          "chapter_mrr": {
+            "baseline": 0.8917,
+            "candidate": 0.9,
+            "delta": 0.0083
+          },
+          "chapter_recall_at_10": {
+            "baseline": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          "chapter_recall_at_5": {
+            "baseline": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          "n": 20,
+          "target_hit_at_10": {
+            "baseline": 0.8625,
+            "candidate": 0.8008,
+            "delta": -0.0617
+          }
+        },
+        "commentary": {
+          "chapter_mrr": {
+            "baseline": 0.7533,
+            "candidate": 0.6978,
+            "delta": -0.0555
+          },
+          "chapter_recall_at_10": {
+            "baseline": 0.9,
+            "candidate": 0.8,
+            "delta": -0.1
+          },
+          "chapter_recall_at_5": {
+            "baseline": 0.9,
+            "candidate": 0.8,
+            "delta": -0.1
+          },
+          "n": 20,
+          "target_hit_at_10": {
+            "baseline": 0.8833,
+            "candidate": 0.9333,
+            "delta": 0.05
+          }
+        },
+        "cross_lingual": {
+          "chapter_mrr": {
+            "baseline": 0.7622,
+            "candidate": 0.8717,
+            "delta": 0.1095
+          },
+          "chapter_recall_at_10": {
+            "baseline": 0.9417,
+            "candidate": 0.9667,
+            "delta": 0.025
+          },
+          "chapter_recall_at_5": {
+            "baseline": 0.825,
+            "candidate": 0.925,
+            "delta": 0.1
+          },
+          "n": 20,
+          "target_hit_at_10": {
+            "baseline": null,
+            "candidate": null,
+            "delta": null
+          }
+        },
+        "overall": {
+          "chapter_mrr": {
+            "baseline": 0.8435,
+            "candidate": 0.8348,
+            "delta": -0.0087
+          },
+          "chapter_recall_at_10": {
+            "baseline": 0.9604,
+            "candidate": 0.9354,
+            "delta": -0.025
+          },
+          "chapter_recall_at_5": {
+            "baseline": 0.9313,
+            "candidate": 0.9125,
+            "delta": -0.0188
+          },
+          "n": 80,
+          "target_hit_at_10": {
+            "baseline": 0.8986,
+            "candidate": 0.8669,
+            "delta": -0.0317
+          }
+        },
+        "variant": {
+          "chapter_mrr": {
+            "baseline": 0.9667,
+            "candidate": 0.8696,
+            "delta": -0.0971
+          },
+          "chapter_recall_at_10": {
+            "baseline": 1.0,
+            "candidate": 0.975,
+            "delta": -0.025
+          },
+          "chapter_recall_at_5": {
+            "baseline": 1.0,
+            "candidate": 0.925,
+            "delta": -0.075
+          },
+          "n": 20,
+          "target_hit_at_10": {
+            "baseline": 0.95,
+            "candidate": 0.8667,
+            "delta": -0.0833
+          }
+        }
+      },
+      "retriever": "qwen_embedding",
+      "synthesis": {
+        "answers_fully_verified_rate": {
+          "baseline": 1.0,
+          "candidate": 1.0,
+          "delta": 0.0
+        },
+        "citation_exact_match_rate": {
+          "baseline": 1.0,
+          "candidate": 1.0,
+          "delta": 0.0
+        },
+        "false_premise_abstention_rate": {
+          "baseline": 1.0,
+          "candidate": 1.0,
+          "delta": 0.0
+        }
+      }
+    }
+  },
+  "markdown": "### zero-shot-qwen3-embed-0.6b vs lexical_hybrid_bm25\n\n| category | n | R@5 | ΔR@5 | R@10 | ΔR@10 | MRR | ΔMRR | Tgt@10 | ΔTgt@10 |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n| overall | 80 | 0.912 | -0.019 | 0.935 | -0.025 | 0.835 | -0.009 | 0.867 | -0.032 |\n| variant | 20 | 0.925 | -0.075 | 0.975 | -0.025 | 0.870 | -0.097 | 0.867 | -0.083 |\n| commentary | 20 | 0.800 | -0.100 | 0.800 | -0.100 | 0.698 | -0.056 | 0.933 | +0.050 |\n| cross_lingual | 20 | 0.925 | +0.100 | 0.967 | +0.025 | 0.872 | +0.110 | - | - |\n| ambiguity | 20 | 1.000 | +0.000 | 1.000 | +0.000 | 0.900 | +0.008 | 0.801 | -0.062 |\n\n| synthesis metric | baseline | candidate | delta |\n|---|---:|---:|---:|\n| citation_exact_match_rate | 1.0000 | 1.0000 | +0.000 |\n| answers_fully_verified_rate | 1.0000 | 1.0000 | +0.000 |\n| false_premise_abstention_rate | 1.0000 | 1.0000 | +0.000 |\n\n### lora-qwen3-embed-0.6b vs lexical_hybrid_bm25\n\n| category | n | R@5 | ΔR@5 | R@10 | ΔR@10 | MRR | ΔMRR | Tgt@10 | ΔTgt@10 |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n| overall | 80 | 0.881 | -0.050 | 0.919 | -0.042 | 0.773 | -0.070 | 0.745 | -0.154 |\n| variant | 20 | 0.975 | -0.025 | 1.000 | +0.000 | 0.812 | -0.155 | 0.725 | -0.225 |\n| commentary | 20 | 0.725 | -0.175 | 0.725 | -0.175 | 0.660 | -0.093 | 0.950 | +0.067 |\n| cross_lingual | 20 | 0.875 | +0.050 | 0.950 | +0.008 | 0.817 | +0.055 | - | - |\n| ambiguity | 20 | 0.950 | -0.050 | 1.000 | +0.000 | 0.805 | -0.087 | 0.559 | -0.303 |\n\n| synthesis metric | baseline | candidate | delta |\n|---|---:|---:|---:|\n| citation_exact_match_rate | 1.0000 | 1.0000 | +0.000 |\n| answers_fully_verified_rate | 1.0000 | 1.0000 | +0.000 |\n| false_premise_abstention_rate | 1.0000 | 1.0000 | +0.000 |\n\n### hybrid-bm25+zs-qwen3-rerank-0.6b vs lexical_hybrid_bm25\n\n| category | n | R@5 | ΔR@5 | R@10 | ΔR@10 | MRR | ΔMRR | Tgt@10 | ΔTgt@10 |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n| overall | 80 | 0.960 | +0.029 | 0.973 | +0.013 | 0.875 | +0.032 | 0.886 | -0.013 |\n| variant | 20 | 1.000 | +0.000 | 1.000 | +0.000 | 0.967 | +0.000 | 1.000 | +0.050 |\n| commentary | 20 | 0.900 | +0.000 | 0.950 | +0.050 | 0.756 | +0.003 | 0.850 | -0.033 |\n| cross_lingual | 20 | 0.942 | +0.117 | 0.942 | +0.000 | 0.838 | +0.075 | - | - |\n| ambiguity | 20 | 1.000 | +0.000 | 1.000 | +0.000 | 0.942 | +0.050 | 0.807 | -0.056 |\n\n| synthesis metric | baseline | candidate | delta |\n|---|---:|---:|---:|\n| citation_exact_match_rate | 1.0000 | 1.0000 | +0.000 |\n| answers_fully_verified_rate | 1.0000 | 1.0000 | +0.000 |\n| false_premise_abstention_rate | 1.0000 | 1.0000 | +0.000 |\n\n### hybrid-bm25+lora-qwen3-rerank-0.6b vs lexical_hybrid_bm25\n\n| category | n | R@5 | ΔR@5 | R@10 | ΔR@10 | MRR | ΔMRR | Tgt@10 | ΔTgt@10 |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n| overall | 80 | 0.948 | +0.017 | 0.960 | +0.000 | 0.911 | +0.067 | 0.894 | -0.005 |\n| variant | 20 | 1.000 | +0.000 | 1.000 | +0.000 | 0.942 | -0.025 | 1.000 | +0.050 |\n| commentary | 20 | 0.900 | +0.000 | 0.900 | +0.000 | 0.803 | +0.050 | 0.867 | -0.017 |\n| cross_lingual | 20 | 0.892 | +0.067 | 0.942 | +0.000 | 0.899 | +0.137 | - | - |\n| ambiguity | 20 | 1.000 | +0.000 | 1.000 | +0.000 | 1.000 | +0.108 | 0.815 | -0.048 |\n\n| synthesis metric | baseline | candidate | delta |\n|---|---:|---:|---:|\n| citation_exact_match_rate | 1.0000 | 1.0000 | +0.000 |\n| answers_fully_verified_rate | 1.0000 | 1.0000 | +0.000 |\n| false_premise_abstention_rate | 1.0000 | 1.0000 | +0.000 |\n\n### hybrid-rrf+lora-embed+lora-rerank vs lexical_hybrid_bm25\n\n| category | n | R@5 | ΔR@5 | R@10 | ΔR@10 | MRR | ΔMRR | Tgt@10 | ΔTgt@10 |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n| overall | 80 | 0.956 | +0.025 | 0.963 | +0.002 | 0.901 | +0.058 | 0.851 | -0.048 |\n| variant | 20 | 0.975 | -0.025 | 1.000 | +0.000 | 0.950 | -0.017 | 0.900 | -0.050 |\n| commentary | 20 | 0.900 | +0.000 | 0.900 | +0.000 | 0.754 | +0.000 | 0.983 | +0.100 |\n| cross_lingual | 20 | 0.950 | +0.125 | 0.950 | +0.008 | 0.953 | +0.190 | - | - |\n| ambiguity | 20 | 1.000 | +0.000 | 1.000 | +0.000 | 0.950 | +0.058 | 0.669 | -0.193 |\n\n| synthesis metric | baseline | candidate | delta |\n|---|---:|---:|---:|\n| citation_exact_match_rate | 1.0000 | 1.0000 | +0.000 |\n| answers_fully_verified_rate | 1.0000 | 1.0000 | +0.000 |\n| false_premise_abstention_rate | 1.0000 | 1.0000 | +0.000 |\n\n### hybrid-rrf+zs-embed+lora-rerank vs lexical_hybrid_bm25\n\n| category | n | R@5 | ΔR@5 | R@10 | ΔR@10 | MRR | ΔMRR | Tgt@10 | ΔTgt@10 |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n| overall | 80 | 0.944 | +0.012 | 0.988 | +0.027 | 0.862 | +0.018 | 0.827 | -0.072 |\n| variant | 20 | 1.000 | +0.000 | 1.000 | +0.000 | 0.910 | -0.057 | 0.925 | -0.025 |\n| commentary | 20 | 0.900 | +0.000 | 1.000 | +0.100 | 0.753 | +0.000 | 0.833 | -0.050 |\n| cross_lingual | 20 | 0.875 | +0.050 | 0.950 | +0.008 | 0.914 | +0.152 | - | - |\n| ambiguity | 20 | 1.000 | +0.000 | 1.000 | +0.000 | 0.870 | -0.022 | 0.722 | -0.141 |\n\n| synthesis metric | baseline | candidate | delta |\n|---|---:|---:|---:|\n| citation_exact_match_rate | 1.0000 | 1.0000 | +0.000 |\n| answers_fully_verified_rate | 1.0000 | 1.0000 | +0.000 |\n| false_premise_abstention_rate | 1.0000 | 1.0000 | +0.000 |\n"
+}
