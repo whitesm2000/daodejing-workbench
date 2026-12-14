@@ -3,6 +3,7 @@
 Milestone 1: fetch, build, stats, inspect <chapter>, diff <chapter>.
 Milestone 2: search, ask, verify, eval, add-doc, list-docs, rm-doc, serve.
 Milestone 3: build-train-data, eval-compare (heavy ML code lives in ddj_workbench.training / neural_retrieval).
+Static Space: export-static (zero-server Hugging Face Static Space).
 """
 from __future__ import annotations
 
@@ -281,6 +282,23 @@ def cmd_eval_compare(args) -> None:
         print(f"comparison written to {args.output}")
 
 
+def cmd_export_static(args) -> None:
+    from . import static_export
+
+    if args.export_db is not None:
+        db = args.export_db
+    elif args.db != DB:
+        if not args.db.exists():
+            raise FileNotFoundError(f"database not found: {args.db}")
+        db = args.db
+    else:
+        db = args.db if args.db.exists() else None
+    r = static_export.export_static(args.out, db)
+    print(f"static site written to {r['out_dir']}: {', '.join(r['files'])}")
+    print(f"corpus.json: {r['corpus_json_bytes']} bytes, {r['chapters']} chapters, "
+          f"{r['witness_rows']} witness rows, {r['commentary_rows']} commentary rows")
+
+
 def main(argv=None) -> None:
     ap = argparse.ArgumentParser(prog="ddj")
     ap.add_argument("--db", type=Path, default=DB)
@@ -357,6 +375,12 @@ def main(argv=None) -> None:
     p.add_argument("--candidates", type=Path, nargs="+", required=True)
     p.add_argument("--output", type=Path, default=ABLATION_REPORT)
     p.set_defaults(fn=cmd_eval_compare)
+
+    p = sub.add_parser("export-static", help="export the Hugging Face Static Space (index.html, corpus.json, README.md)")
+    p.add_argument("--out", type=Path, required=True, help="output directory")
+    p.add_argument("--db", dest="export_db", type=Path, default=None,
+                   help="corpus database (default: the global --db, built on the fly when absent)")
+    p.set_defaults(fn=cmd_export_static)
 
     args = ap.parse_args(argv)
     if hasattr(sys.stdout, "reconfigure"):

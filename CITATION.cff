@@ -6,6 +6,7 @@ authors:
   - family-names: Park
     given-names: Jaeho
 repository-code: "https://github.com/whitesm2000/daodejing-workbench"
+url: "https://huggingface.co/spaces/whitesm2000/daodejing-workbench"
 license: MIT
 keywords:
   - Daodejing
@@ -27,5 +28,5 @@ abstract: >-
   verifier, 100-question scholarly benchmark, and open-weight LoRA fine-tuning lab
   for the Daodejing, built exclusively from CC BY-SA 4.0 / Public Domain Chinese
   Wikisource snapshots.
-version: "0.4.0"
+version: "0.4.1"
 date-released: "2026-12-13"

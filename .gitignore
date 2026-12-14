@@ -13,3 +13,6 @@ dist/
 # local secondary library: user-added (often copyrighted) PDFs/notes must never be committed
 data/local/
 runs/
+
+# static Space build output and delegate evidence
+.delegate-evidence/

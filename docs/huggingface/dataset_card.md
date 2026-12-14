@@ -32,7 +32,7 @@ An open, deterministic, reproducible multi-witness and era-stratified commentary
 
 ## Why This Dataset Exists
 
-Digital libraries like `ctext.org` prohibit automated bulk redistribution and strip commentary from literal translations, while general LLMs routinely conflate excavated manuscripts with received editions (e.g., attributing received `常` to Mawangdui instead of pre-taboo `恆`, or inventing Wang Bi commentary on Chapter 31 where none survives). This dataset provides:
+Many classical digital libraries prohibit automated bulk redistribution and strip commentary from literal translations, while general LLMs routinely conflate excavated manuscripts with received editions (e.g., attributing received `常` to Mawangdui instead of pre-taboo `恆`, or inventing Wang Bi commentary on Chapter 31 where none survives). This dataset provides:
 
 1. **6 aligned textual witnesses** (`data/processed/witnesses.jsonl`, 438 chapter rows, 1,143 canonical clauses) preserving authentic manuscript order, lacunae (`□`), and Guodian diplomatic + glossed readings.
 2. **5 era-stratified commentary traditions** (`data/processed/commentaries.jsonl`, 1,964 rows) spanning Warring States Legalism through Northern Song syncretism.
@@ -72,7 +72,7 @@ Digital libraries like `ctext.org` prohibit automated bulk redistribution and st
 
 ## Provenance & Licensing
 
-* **License:** Corpus texts are public-domain historical works sourced exclusively from **Chinese Wikisource (`zh.wikisource.org`)** under **CC BY-SA 4.0**. Zero data was taken from `ctext.org` or copyrighted modern editions/translations.
+* **License:** Corpus texts are public-domain historical works sourced exclusively from **Chinese Wikisource (`zh.wikisource.org`)** under **CC BY-SA 4.0**. Zero data was taken from proprietary/restricted libraries or copyrighted modern editions/translations.
 * **Exact Revision Provenance:** Every one of the 12 source pages is pinned by exact MediaWiki `revid`, timestamp, URL, and SHA-256 hash in `data/raw/manifest.json` (and processed SHA-256s in `data/processed/manifest.json`). Re-running `ddj build` reproduces byte-identical JSONL files.
 
 ## Known Limitations & Request for Scholarly Critique
@@ -80,3 +80,10 @@ Digital libraries like `ctext.org` prohibit automated bulk redistribution and st
 1. **Wikisource base transcriptions vs. critical print editions:** Base texts reflect community-proofread Chinese Wikisource transcriptions (e.g., Huating Zhang Wang Bi, Siku Quanshu Su Zhe, *Changsha Mawangdui Hanmu Jianbo Jicheng* transclusions, Simplified Guodian transcription converted to Traditional for diffing). They have not yet been audited character-by-character against critical print collations such as Gao Ming (*Boshu Laozi Jiaozhu*), Liu Xiaogan, or Scott Cook (*The Bamboo Texts of Guodian*).
 2. **Global character diff on reordered passages:** Where a witness reorders clauses relative to Wang Bi (notably Guodian Ch. 19), single global Needleman-Wunsch alignment is noisier than clause-reordered alignment.
 3. **Benchmark review:** The 100 eval questions were validated programmatically against the SQLite corpus for extant/non-extant targets and key phrases, but have not yet been independently audited by a Sinologist. Corrections via GitHub issues or pull requests are warmly welcomed.
+
+## Links
+
+* GitHub (code, benchmark, builders): https://github.com/whitesm2000/daodejing-workbench
+* Live interactive workbench (Hugging Face Static Space): https://huggingface.co/spaces/whitesm2000/daodejing-workbench
+* Retrieval reranker LoRA: https://huggingface.co/whitesm2000/daodejing-qwen3-reranker-0.6b-lora
+* Citation RFT MLX LoRA: https://huggingface.co/whitesm2000/daodejing-qwen3-4b-citation-rft-mlx

@@ -294,7 +294,7 @@ def test_jsonl_rows_are_valid_sorted_utf8():
 def test_no_non_open_source_references():
     needle = "ctext" + ".org"
     hits = []
-    for base in (ROOT / "src", ROOT / "tests", ROOT / "data"):
+    for base in (ROOT / "src", ROOT / "tests", ROOT / "data", ROOT / "docs"):
         for p in base.rglob("*"):
             if p.is_file() and p.suffix not in (".sqlite", ".pyc") and "__pycache__" not in p.parts:
                 if needle in p.read_text(encoding="utf-8", errors="ignore").lower():

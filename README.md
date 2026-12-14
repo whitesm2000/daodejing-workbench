@@ -18,6 +18,17 @@ Built from scratch on public-domain / CC BY-SA 4.0 Chinese Wikisource snapshots 
   Wikisource under CC BY-SA 4.0; `data/raw/manifest.json` records page title, revision id,
   timestamp, URL, licence and SHA-256 of every snapshot, so attribution is reproducible.
 
+## Live Demo & Hugging Face Releases
+
+* **Live Interactive Workbench (HF Static Space):** https://huggingface.co/spaces/whitesm2000/daodejing-workbench
+  (read-only, zero cold start: chapter views, clause-aligned witness diff, in-browser citation verifier, bilingual search)
+* **Dataset & Benchmark:** https://huggingface.co/datasets/whitesm2000/daodejing-stratified-philology
+* **Retrieval Reranker LoRA:** https://huggingface.co/whitesm2000/daodejing-qwen3-reranker-0.6b-lora
+* **Citation RFT MLX LoRA:** https://huggingface.co/whitesm2000/daodejing-qwen3-4b-citation-rft-mlx
+
+The Space is generated deterministically from this repository: `python.exe -m ddj_workbench.cli export-static --out <dir>`
+writes `index.html`, `corpus.json` and `README.md` (stdlib only, no CDN, byte-identical across runs).
+
 ## Quick start
 
 ```
